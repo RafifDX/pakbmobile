@@ -1,0 +1,37 @@
+# Python / Django
+api/Synapse/__pycache__/
+api/Synapse/*.pyc
+api/Synapse/*.pyo
+api/Synapse/*.log
+api/Synapse/db.sqlite3
+api/Synapse/staticfiles/
+api/Synapse/media/
+api/Synapse/pakbmobile/
+api/Synapse/.env
+
+# Flutter / Dart
+Projek_Akhir/.dart_tool/
+Projek_Akhir/.flutter-plugins
+Projek_Akhir/.flutter-plugins-dependencies
+Projek_Akhir/.packages
+Projek_Akhir/build/
+Projek_Akhir/android/.gradle/
+Projek_Akhir/android/app/debug/
+Projek_Akhir/android/app/profile/
+Projek_Akhir/android/app/release/
+Projek_Akhir/ios/Pods/
+Projek_Akhir/ios/.symlinks/
+Projek_Akhir/pubspec.lock
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model files (uncomment jika > 100MB)
+# *.h5
